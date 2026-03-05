@@ -1,0 +1,29 @@
+.flex-container1 {
+    display: flex;
+    background-color: blue;
+    padding: 10px;
+    gap: 10px;
+}
+
+.flex-container1 div {
+    background-color: red;
+    padding: 30px;
+    flex-grow: 1;
+}
+
+
+
+
+.flex-container2 {
+    margin-top: 50px;
+    display: flex;
+    background-color: green;
+    padding: 10px;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.flex-container2 div {
+    background-color: yellow;
+    width: 300px;
+}   
